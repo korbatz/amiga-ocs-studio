@@ -1,4 +1,5 @@
 ![Amiga OCS Studio](screenshot.png)
+Test image: Lenna — Lena Forsén, photographed by Dwight Hooker for Playboy (November 1972); used in image-processing research since 1973.
 
 # Amiga OCS Studio
 
