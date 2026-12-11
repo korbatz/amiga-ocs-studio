@@ -1,4 +1,4 @@
-![Amiga OCS Studio — GIMP plug-in screenshot](./screenshot.jpg)
+![Amiga OCS Studio — GIMP plug-in screenshot](screenshot.jpg)
 
 # Amiga OCS Studio
 
